@@ -5,4 +5,4 @@
 ![image](https://user-images.githubusercontent.com/1307187/227065029-2970b24e-1030-40d7-90ee-99e7fa4cfdc8.png)
 
 - [스타워즈 옥토캣 보기](https://github.com/progh2/HelloGit32/wiki/SecondPage)
-- [[SecondPage]]
+- [[여기클릭|SecondPage]]
